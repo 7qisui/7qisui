@@ -1,69 +1,77 @@
-<!-- 顶部打字机动态标题 -->
+<!-- 顶部自定义动效 SVG 横幅 -->
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1200&color=58A6FF&center=true&vCenter=true&width=680&lines=%E6%AC%A2%E8%BF%8E%E6%9D%A5%E5%88%B0%E5%B0%8F%E9%99%88%E7%9A%84%E5%AE%B6%EF%BC%81;Hi+there%2C+I'm+7qisui+%F0%9F%91%8B;%E7%83%AD%E7%88%B1%E8%AE%A1%E7%AE%97%E6%9C%BA+%C2%B7+%E6%8C%81%E7%BB%AD%E5%AD%A6%E4%B9%A0%E4%B8%8E%E5%88%9B%E9%80%A0" alt="Typing SVG" />
+  <img src="./assets/hero-banner.svg" width="100%" alt="欢迎来到小陈的主页" />
 </div>
 
 <br/>
 
-<!-- 个人名片区 -->
+<!-- 个人名片区（左图右文） -->
 <table width="100%">
   <tr>
-    <td align="center" valign="middle" width="280">
-      <img width="200" alt="卡通人物" src="https://github.com/user-attachments/assets/03e54c3b-12e2-43f1-a687-421f8bb817b5" />
+    <td align="center" valign="middle" width="240">
+      <img width="185" alt="七岁" src="https://github.com/user-attachments/assets/03e54c3b-12e2-43f1-a687-421f8bb817b5" />
     </td>
     <td valign="middle">
-      <h2>你好！我是七岁 👋</h2>
-      <p>一名喜欢计算机的大学生，欢迎来到我的 GitHub 主页，祝你生活愉快！</p>
-      <p><b>📬 联系我：</b></p>
+      <h3>👋 你好！我是七岁（7qisui）</h3>
+      <p>一名热爱计算机的大学生，喜欢折腾前后端开发、系统工具与 AI 应用，欢迎来我的 GitHub 主页逛逛，祝你生活愉快！</p>
       <p>
         <a href="mailto:2776502384@qq.com">
-          <img src="https://img.shields.io/badge/Email-2776502384%40qq.com-EA4335?style=flat-square&logo=gmail&logoColor=white" />
+          <img src="https://img.shields.io/badge/Email-2776502384%40qq.com-161B22?style=for-the-badge&logo=gmail&logoColor=F5B951" alt="Email" />
         </a>
-        <img src="https://img.shields.io/badge/QQ-2776502384-12B7F5?style=flat-square&logo=tencentqq&logoColor=white" />
-        <img src="https://img.shields.io/badge/WeChat-cyl13579200314-07C160?style=flat-square&logo=wechat&logoColor=white" />
+        <img src="https://img.shields.io/badge/QQ-2776502384-161B22?style=for-the-badge&logo=tencentqq&logoColor=58A6FF" alt="QQ" />
+        <img src="https://img.shields.io/badge/WeChat-cyl13579200314-161B22?style=for-the-badge&logo=wechat&logoColor=3FB950" alt="WeChat" />
       </p>
-      <p><sub>（手机号码建议按需决定是否公开在主页，以免被爬虫骚扰）</sub></p>
+      <p>
+        <img src="https://komarev.com/ghpvc/?username=7qisui&label=PROFILE%20VIEWS&color=F5B951&labelColor=161B22&style=flat-square" alt="Profile Views" />
+      </p>
+    </td>
+  </tr>
+</table>
+
+<div align="center">
+  <img src="./assets/divider.svg" width="100%" alt="" />
+</div>
+
+<!-- 交大主楼夜景视觉主图 -->
+<div align="center">
+  <img width="100%" alt="西安交通大学夜景" src="https://github.com/user-attachments/assets/7c1e3c02-2345-4eaa-95b2-a9be85fe8a1c" />
+  <br/>
+  <sub><i>✨ 光影与代码之间 · Xi'an Jiaotong University</i></sub>
+</div>
+
+<br/>
+
+<!-- 自定义终端风格简介卡（本地 SVG，永不挂） -->
+<div align="center">
+  <img src="./assets/terminal-card.svg" width="100%" alt="7qisui Profile JSON" />
+</div>
+
+<div align="center">
+  <img src="./assets/divider.svg" width="100%" alt="" />
+</div>
+
+<!-- 底部两栏并排：左侧技术栈 + 右侧暗黑黑金连续活跃统计 -->
+<table width="100%">
+  <tr>
+    <td align="center" valign="middle" width="44%">
+      <h4>🛠️ Tech Stack</h4>
+      <br/>
+      <img src="https://skillicons.dev/icons?i=html,css,js,py,java&theme=dark" alt="Languages" />
+      <br/><br/>
+      <img src="https://skillicons.dev/icons?i=git,github,vscode,docker,linux&theme=dark" alt="Tools" />
+      <br/><br/>
+      <sub><i>持续点亮更多技能树...</i></sub>
+    </td>
+    <td align="center" valign="middle" width="56%">
+      <h4>🔥 Coding Streak</h4>
+      <img width="100%" src="https://streak-stats.demolab.com?user=7qisui&theme=dark&background=0D1117&border=262C36&stroke=262C36&ring=F5B951&fire=F5B951&currStreakNum=F0F6FC&sideNums=F0F6FC&currStreakLabel=F5B951&sideLabels=8B949E&dates=8B949E&border_radius=12" alt="GitHub Streak" />
     </td>
   </tr>
 </table>
 
 <br/>
 
-<!-- 校园横幅图 -->
+<!-- 底部自定义动效波浪页脚 -->
 <div align="center">
-  <img width="100%" alt="交大" src="https://github.com/user-attachments/assets/7c1e3c02-2345-4eaa-95b2-a9be85fe8a1c" />
-</div>
-
-<br/>
-
-<!-- 技术栈徽章 -->
-<div align="center">
-  <h3>🛠️ 技术栈</h3>
-  <img src="https://img.shields.io/badge/-HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
-  <img src="https://img.shields.io/badge/-CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
-  <img src="https://img.shields.io/badge/-JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-</div>
-
-<br/>
-
-<!-- GitHub 数据卡片 -->
-<div align="center">
-  <h3>📊 GitHub 数据</h3>
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=7qisui&show_icons=true&theme=tokyo-night&hide_border=true" alt="GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=7qisui&layout=compact&theme=tokyo-night&hide_border=true" alt="Top Languages" />
-</div>
-
-<br/>
-
-<!-- GitHub 连续活跃统计（已实测 200 可用） -->
-<div align="center">
-  <h3>📊 GitHub 活跃统计</h3>
-  <img src="https://streak-stats.demolab.com?user=7qisui&theme=tokyo-night&hide_border=true" alt="GitHub Streak" />
-</div>
-
-<br/>
-
-<!-- 底部访问统计 -->
-<div align="center">
-  <img src="https://komarev.com/ghpvc/?username=7qisui&label=Profile%20Views&color=58A6FF&style=flat-square" alt="Profile Views" />
+  <img src="./assets/footer-wave.svg" width="100%" alt="Footer" />
 </div>

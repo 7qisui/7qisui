@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 84" width="900" height="84" role="img" aria-label="Footer">
+  <defs>
+    <linearGradient id="wave1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#58A6FF" stop-opacity="0.18"/>
+      <stop offset="50%" stop-color="#F5B951" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#58A6FF" stop-opacity="0.18"/>
+    </linearGradient>
+    <linearGradient id="wave2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F5B951" stop-opacity="0.10"/>
+      <stop offset="50%" stop-color="#58A6FF" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#F5B951" stop-opacity="0.10"/>
+    </linearGradient>
+    <clipPath id="footClip">
+      <rect x="0" y="0" width="900" height="84" rx="14"/>
+    </clipPath>
+  </defs>
+  <style>
+    .ft {
+      font-family: "JetBrains Mono", Consolas, "PingFang SC", sans-serif;
+      font-size: 12.5px;
+      fill: #94A3B8;
+      letter-spacing: 0.8px;
+    }
+    .w1 { animation: sway 7s ease-in-out infinite alternate; }
+    .w2 { animation: sway2 9s ease-in-out infinite alternate; }
+    @keyframes sway { from { transform: translateX(-18px); } to { transform: translateX(18px); } }
+    @keyframes sway2 { from { transform: translateX(16px); } to { transform: translateX(-16px); } }
+  </style>
+  <g clip-path="url(#footClip)">
+    <rect width="900" height="84" fill="#0D1117"/>
+    <path class="w1" d="M-40,56 Q200,24 450,50 T940,46 L940,90 L-40,90 Z" fill="url(#wave1)"/>
+    <path class="w2" d="M-40,62 Q240,34 480,58 T940,54 L940,90 L-40,90 Z" fill="url(#wave2)"/>
+    <text x="450" y="42" text-anchor="middle" class="ft">✦  Thanks for visiting · 祝你代码无 Bug，生活常开心  ✦</text>
+  </g>
+</svg>
