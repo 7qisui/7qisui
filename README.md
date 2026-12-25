@@ -55,12 +55,10 @@
 
 <br/>
 
-<!-- 贡献活跃度折线图（已修复断行问题） -->
+<!-- GitHub 连续活跃统计（已实测 200 可用） -->
 <div align="center">
-  <h3>📈 活跃度曲线</h3>
-  <a href="https://github.com/ashutosh00710/github-readme-activity-graph">
-    <img width="98%" alt="7qisui's github activity graph" src="https://github-readme-activity-graph.vercel.app/graph?username=7qisui&theme=tokyo-night&hide_border=true&area=true" />
-  </a>
+  <h3>📊 GitHub 活跃统计</h3>
+  <img src="https://streak-stats.demolab.com?user=7qisui&theme=tokyo-night&hide_border=true" alt="GitHub Streak" />
 </div>
 
 <br/>
